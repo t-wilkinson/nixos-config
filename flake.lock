@@ -660,11 +660,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1794113513,
-        "narHash": "sha256-gwfqzSkCOIv960BH8zZ4HA7m+XeuSHInOiWlwy4q6Hc=",
+        "lastModified": 1796106124,
+        "narHash": "sha256-z/nn1Y9aLJU4nlbLAFWoXRUcYq1Zwk1KI1vJX5NEhhM=",
         "owner": "t-wilkinson",
         "repo": "zortex.nvim",
-        "rev": "4735a94fef671ecfe548ecbf4cc083f1eeadd68e",
+        "rev": "2dce32c58375db0aef6e04ccb49e98bd04eaeabb",
         "type": "github"
       },
       "original": {
